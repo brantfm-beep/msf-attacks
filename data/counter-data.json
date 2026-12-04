@@ -2,7 +2,7 @@
   "Cosmic Crucible": {
     "mode": "Cosmic Crucible",
     "season": "Season 26",
-    "source": "Marvel Church scheduled refresh (2026-12-03T12:37:29Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-04T19:03:51Z)",
     "defenses": [
       {
         "group": "A.I. Avenger",
@@ -9024,7 +9024,7 @@
   "Alliance War": {
     "mode": "Alliance War",
     "season": "Current War Season",
-    "source": "Marvel Church scheduled refresh (2026-12-03T12:37:29Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-04T19:03:51Z)",
     "defenses": [
       {
         "group": "A. I. Avenger",
@@ -10188,6 +10188,15 @@
         "variant": "Alpha Flight",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
             "notes": "",
@@ -10275,6 +10284,15 @@
         "variant": "Alpha Flight + Odin",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
             "notes": "",
@@ -10335,6 +10353,15 @@
         "variant": "Alpha Flight + Mephisto + America Chavez",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
             "notes": "",
@@ -10392,12 +10419,12 @@
           },
           {
             "display": "Liberty",
-            "rating": "▲▲▲",
+            "rating": "▼",
             "notes": "",
             "tokens": [
               "liberty"
             ],
-            "score": 50
+            "score": 10
           }
         ]
       },
@@ -10405,6 +10432,15 @@
         "group": "Alpha Flight + Mephisto + Ares",
         "variant": "Alpha Flight + Mephisto + Ares",
         "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
           {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
@@ -10489,6 +10525,15 @@
         "variant": "Alpha Flight + Mephisto + Shadow King",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
             "notes": "",
@@ -10539,6 +10584,15 @@
         "group": "Alpha Flight + Ares + America Chavez",
         "variant": "Alpha Flight + Ares + America Chavez",
         "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
           {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
@@ -10599,6 +10653,15 @@
         "group": "Alpha Flight + Super Skrull",
         "variant": "Alpha Flight + Super Skrull",
         "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
           {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
@@ -11599,6 +11662,15 @@
         "variant": "Astral",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -11617,21 +11689,10 @@
             "score": 50
           },
           {
-            "display": "Undying + Ares (start with Scarlet Witch Zombie’s Basic)",
+            "display": "Undying",
             "rating": "▲▲",
             "notes": "",
             "tokens": [
-              "ares (start with scarlet witch zombie’s basic)",
-              "undying"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Undying + Phoenix Force Duo (without Scarlet Witch (Zombie))",
-            "rating": "▲▲",
-            "notes": "With Iron Man (Zombie), use Special on Emma Frost (X-Men), and with Hela Ultimate on Emma Frost (X-Men). You will spread every negativity from her to the rest of the Astral team – most importantly Ability Block. With Omega Red (Phoenix Force), use a Special on the far left or far right opponent. With Juggernaut (Zombie), use the Ultimate to hit three opponents standing next to each other.",
-            "tokens": [
-              "phoenix force duo )",
               "undying"
             ],
             "score": 40
@@ -11742,6 +11803,15 @@
         "variant": "Astral + Mephisto",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -11814,42 +11884,19 @@
         ]
       },
       {
-        "group": "Astral + Mephisto + Thanos (Endgame) (no Shadow King and Emma Frost (X-Men))",
-        "variant": "Astral + Mephisto + Thanos (Endgame) (no Shadow King and Emma Frost (X-Men))",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Secret Warrior",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "secret warrior"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Fantastic Four (MCU)",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "fantastic four (mcu)"
-            ],
-            "score": 40
-          }
-        ]
-      },
-      {
         "group": "Astral + Cosmic Ghost Rider",
         "variant": "Astral + Cosmic Ghost Rider",
         "counters": [
+          {
+            "display": "Savage Land + Silver Sable",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land",
+              "silver sable"
+            ],
+            "score": 50
+          },
           {
             "display": "Brimstone",
             "rating": "▲▲▲",
@@ -11947,6 +11994,15 @@
         "variant": "Astral + Odin",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -12012,6 +12068,15 @@
         "variant": "Astral + Black Cat",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -12062,6 +12127,15 @@
         "group": "Astral + Blue Marvel",
         "variant": "Astral + Blue Marvel",
         "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
           {
             "display": "Brimstone + Guardian (no Elsa Bloodstone) (your Daimon Hellstrom needs to have 1+ Daimonds)",
             "rating": "▲",
@@ -12266,6 +12340,24 @@
         "variant": "Brimstone",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone + Emma Frost (no Elsa Bloodstone)",
             "rating": "▲▲▲",
             "notes": "",
@@ -12285,6 +12377,15 @@
             "score": 40
           },
           {
+            "display": "Symbiote Six",
+            "rating": "▼",
+            "notes": "",
+            "tokens": [
+              "symbiote six"
+            ],
+            "score": 10
+          },
+          {
             "display": "Fantastic Four (MCU) + Emma Frost",
             "rating": "▼",
             "notes": "",
@@ -12293,19 +12394,6 @@
               "fantastic four (mcu)"
             ],
             "score": 10
-          },
-          {
-            "display": "Emma Frost + Emma Frost (X-Men) + Storm + Jean Grey + Ares",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "ares",
-              "emma frost",
-              "emma frost (x-men)",
-              "jean grey",
-              "storm"
-            ],
-            "score": 5
           },
           {
             "display": "Emma Frost + Black Cat + Scarlet Witch (Zombie) + Havok + Songbird",
@@ -12332,6 +12420,37 @@
               "storm"
             ],
             "score": 5
+          },
+          {
+            "display": "Emma Frost + Emma Frost (X-Men) + Storm + Jean Grey + Ares",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "ares",
+              "emma frost",
+              "emma frost (x-men)",
+              "jean grey",
+              "storm"
+            ],
+            "score": 5
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 5
+          },
+          {
+            "display": "Shadow Conclave",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "shadow conclave"
+            ],
+            "score": 5
           }
         ]
       },
@@ -12340,6 +12459,33 @@
         "variant": "Brimstone + Apocalypse",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Shadow Conclave",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "shadow conclave"
+            ],
+            "score": 40
+          },
+          {
             "display": "Winter Guard",
             "rating": "▲▲",
             "notes": "",
@@ -12347,6 +12493,33 @@
               "winter guard"
             ],
             "score": 40
+          },
+          {
+            "display": "Symbiote Six",
+            "rating": "▼",
+            "notes": "",
+            "tokens": [
+              "symbiote six"
+            ],
+            "score": 10
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 5
+          },
+          {
+            "display": "Shadow Conclave",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "shadow conclave"
+            ],
+            "score": 5
           }
         ]
       },
@@ -13117,6 +13290,15 @@
         "variant": "Fantastic Four (MCU)",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -13142,6 +13324,15 @@
             "tokens": [
               "emma frost",
               "fantastic four (mcu)"
+            ],
+            "score": 40
+          },
+          {
+            "display": "Winter Guard",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "winter guard"
             ],
             "score": 40
           },
@@ -13175,6 +13366,15 @@
         "variant": "Fantastic Four (MCU) + Professor Xavier",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Omen",
             "rating": "▲▲",
             "notes": "",
@@ -13186,7 +13386,7 @@
           {
             "display": "Brimstone + Black Cat",
             "rating": "▲▲",
-            "notes": "With Hellcat Stun Invisible Woman (Ultimate), and with Black Cat Stun Professor Xavier (Special).",
+            "notes": "With Hellcat Stun Invisible Woman (Ultimate) and with Black Cat Stun Professor Xavier (Special)",
             "tokens": [
               "black cat",
               "brimstone"
@@ -13232,6 +13432,15 @@
         "variant": "Fantastic Four (MCU) + Professor Xavier + Nightcrawler",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Quasar + Mephisto + Ares + Storm + Black Cat",
             "rating": "▲▲▲",
             "notes": "With Black Cat use Special on Franklin Richards, with Storm use Special on Invisible Woman (MCU), with Quasar use Ultimate on Professor Xavier.",
@@ -13272,6 +13481,15 @@
         "group": "Fantastic Four (MCU) + Professor Xavier + Blue Marvel",
         "variant": "Fantastic Four (MCU) + Professor Xavier + Blue Marvel",
         "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
           {
             "display": "Professor Xavier + Quasar + Shadow King + Blue Marvel + Dormammu",
             "rating": "▲▲▲",
@@ -13315,6 +13533,15 @@
         "variant": "Fantastic Four (MCU) + Professor Xavier + Odin",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Quasar + Ares + Black Cat + Songbird + Havok or Mephisto if punch up is huge",
             "rating": "▲▲",
             "notes": "Use Songbird’s Ultimate, use Black Cat’s Special to stun Franklin. With Quasar, use the Ultimate ability and aim at Professor Xavier. Once Xavier and Franklin are eliminated, shift your focus to Odin.",
@@ -13355,6 +13582,15 @@
         "variant": "Fantastic Four (MCU) + Professor Xavier + Mephisto",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Fantstic Four (MCU) + Professor Xavier + Emma Frost",
             "rating": "▲▲▲",
             "notes": "",
@@ -13382,6 +13618,15 @@
         "variant": "Fantastic Four (MCU) + Professor Xavier + Emma Frost",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone + Apocalypse (no Elsa Bloodstone)",
             "rating": "▲▲",
             "notes": "",
@@ -13398,6 +13643,15 @@
         "variant": "Fantastic Four (MCU) + Mephisto + Thanos (Endgame)",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -13405,19 +13659,6 @@
               "brimstone"
             ],
             "score": 50
-          },
-          {
-            "display": "Quasar + Black Cat + Songbird + Ares + Apocalypse",
-            "rating": "▲▲",
-            "notes": "Use Black Cat’s Special to Stun Franklin. Activate Songbird’s Ultimate for maximum impact. With Quasar, avoid hitting Thanos (Endgame) prematurely to prevent triggering his Passive ability when his HP drops below 50%. Instead, hit 3 enemies on the other side with his Ultimate. Finally, Apocalypse’s Ultimate, followed by Empowered Basic attacks, is used to finish off Thanos (Endgame) effectively.",
-            "tokens": [
-              "apocalypse",
-              "ares",
-              "black cat",
-              "quasar",
-              "songbird"
-            ],
-            "score": 40
           },
           {
             "display": "Mercs for Money + Knull + Sasquatch, or any other pre-Taunt (no Deathpool and Daken)",
@@ -13438,32 +13679,28 @@
               "undying"
             ],
             "score": 40
-          }
-        ]
-      },
-      {
-        "group": "Fantastic Four (MCU) + Odin + Nightcrawler (no Invisible Woman (MCU) and The Thing)",
-        "variant": "Fantastic Four (MCU) + Odin + Nightcrawler (no Invisible Woman (MCU) and The Thing)",
-        "counters": [
-          {
-            "display": "Undying",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "undying"
-            ],
-            "score": 50
           },
           {
-            "display": "Fantastic Four (MCU) + Ares + Black Cat (no Mister Fantastic (MCU) and The Thing)",
-            "rating": "▲",
+            "display": "Winter Guard",
+            "rating": "▲▲",
             "notes": "",
             "tokens": [
-              "ares",
-              "black cat and the thing)",
-              "fantastic four (mcu)"
+              "winter guard"
             ],
-            "score": 30
+            "score": 40
+          },
+          {
+            "display": "Quasar + Black Cat + Songbird + Ares + Apocalypse",
+            "rating": "▲▲",
+            "notes": "Use Black Cat’s Special to Stun Franklin. Activate Songbird’s Ultimate for maximum impact. With Quasar, avoid hitting Thanos (Endgame) prematurely to prevent triggering his Passive ability when his HP drops below 50%. Instead, hit 3 enemies on the other side with his Ultimate. Finally, Apocalypse’s Ultimate, followed by Empowered Basic attacks, is used to finish off Thanos (Endgame) effectively.",
+            "tokens": [
+              "apocalypse",
+              "ares",
+              "black cat",
+              "quasar",
+              "songbird"
+            ],
+            "score": 40
           }
         ]
       },
@@ -13471,6 +13708,15 @@
         "group": "Fantastic Four (MCU) + Odin",
         "variant": "Fantastic Four (MCU) + Odin",
         "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
           {
             "display": "Undying",
             "rating": "▲▲▲",
@@ -14970,6 +15216,15 @@
         "variant": "Infestation",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -15555,6 +15810,15 @@
         "variant": "Liberty",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -15662,6 +15926,15 @@
         "variant": "Liberty + Professor X",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Quasar + Apocalypse + Songbird + Jean Grey + Storm",
             "rating": "▲▲",
             "notes": "To execute the counter effectively, use Ultimate with Songbird. Activate Storm’s Special, specifically targeting Falcon (Joaquin). Employ Jean’s Special, targeting Peggy. Deploy Quasar’s Special to impact three enemies simultaneously. Conclude by defeating Professor using Apocalypse’s Ultimate, followed by an Empowered Basic attack.",
@@ -15681,6 +15954,15 @@
         "variant": "Mercs For Money",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -15699,20 +15981,20 @@
             "score": 50
           },
           {
+            "display": "Undying",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "undying"
+            ],
+            "score": 40
+          },
+          {
             "display": "Mercs For Money",
             "rating": "▲",
             "notes": "",
             "tokens": [
               "mercs for money"
-            ],
-            "score": 30
-          },
-          {
-            "display": "Undying + 1",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "undying"
             ],
             "score": 30
           },
@@ -16879,314 +17161,6 @@
         ]
       },
       {
-        "group": "Odin + Black Knight + Mephisto + Doctor Doom + Super Skrull",
-        "variant": "Odin + Black Knight + Mephisto + Doctor Doom + Super Skrull",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Scarlet Witch (Zombie) + Odin + 3 new Absolute A-Force",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "3 new absolute a-force",
-              "odin",
-              "scarlet witch (zombie)"
-            ],
-            "score": 40
-          }
-        ]
-      },
-      {
-        "group": "Odin + Black Knight + Cosmic Ghost Rider + Gorr + Emma Frost",
-        "variant": "Odin + Black Knight + Cosmic Ghost Rider + Gorr + Emma Frost",
-        "counters": [
-          {
-            "display": "Brimstone + Apocalypse (no Elsa Bloodstone)",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "apocalypse",
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Hive-Mind + Knull + Silver Sable (no Venom and Gvenom) – use Knull’s Special on his first turn",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "hive-mind",
-              "knull",
-              "silver sable"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Liberty + Mephisto (no War Machine) – use Mephisto Empowered Basic on Odin, then normal Basic on Odin",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "liberty",
-              "mephisto"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Ares + Mephisto + Black Knight + Phoenix Force – use Mephisto Empowered Basic on Odin, then normal Basic on Odin",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "ares",
-              "black knight",
-              "mephisto",
-              "phoenix force"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Orchis + Ares + Silver Sable (no Sentinel and Omega Sentinel)",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "ares",
-              "orchis",
-              "silver sable"
-            ],
-            "score": 5
-          },
-          {
-            "display": "Nightstalker + Ares + Silver Sable (no Moon Knight and Agatha Harkness)",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "ares",
-              "nightstalker",
-              "silver sable"
-            ],
-            "score": 5
-          }
-        ]
-      },
-      {
-        "group": "Odin + Black Knight + Cosmic Ghost Rider + Cable + Northstar",
-        "variant": "Odin + Black Knight + Cosmic Ghost Rider + Cable + Northstar",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Quasar + Ares + Jean Grey + Storm + Havok",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "ares",
-              "havok",
-              "jean grey",
-              "quasar",
-              "storm"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Fantastic Four (MCU) + Odin (no The Thing)",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "fantastic four (mcu)",
-              "odin"
-            ],
-            "score": 5
-          }
-        ]
-      },
-      {
-        "group": "Odin + Black Knight + Thanos (Endgame) + Nightcrawler + Ghost Rider (Robbie)",
-        "variant": "Odin + Black Knight + Thanos (Endgame) + Nightcrawler + Ghost Rider (Robbie)",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Undying + Apocalypse",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "apocalypse",
-              "undying"
-            ],
-            "score": 30
-          }
-        ]
-      },
-      {
-        "group": "Odin + Knull + Super Skrull + Quicksilver + Gladiator",
-        "variant": "Odin + Knull + Super Skrull + Quicksilver + Gladiator",
-        "counters": [
-          {
-            "display": "Undying + Odin + Ares (no Juggernaut (Zombie))",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "ares )",
-              "odin",
-              "undying"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Quasar + Jean Grey + Storm + Apocalypse + Songbird",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "apocalypse",
-              "jean grey",
-              "quasar",
-              "songbird",
-              "storm"
-            ],
-            "score": 30
-          }
-        ]
-      },
-      {
-        "group": "Odin + Knull + Super Skrull + Emma Frost (X-Men) + Gladiator",
-        "variant": "Odin + Knull + Super Skrull + Emma Frost (X-Men) + Gladiator",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Liberty + Quasar (no War Machine)",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "liberty",
-              "quasar"
-            ],
-            "score": 5
-          }
-        ]
-      },
-      {
-        "group": "Odin + Knull + Black Knight + Black Cat + Thanos (Endgame)",
-        "variant": "Odin + Knull + Black Knight + Black Cat + Thanos (Endgame)",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Absolute A-Force",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "absolute a-force"
-            ],
-            "score": 5
-          }
-        ]
-      },
-      {
-        "group": "Odin + Ares + Super Skrull + Gladiator + Emma Frost (X-Men)",
-        "variant": "Odin + Ares + Super Skrull + Gladiator + Emma Frost (X-Men)",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Absolute A-Force",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "absolute a-force"
-            ],
-            "score": 5
-          },
-          {
-            "display": "Undying + Quasar",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "quasar",
-              "undying"
-            ],
-            "score": 5
-          },
-          {
-            "display": "Liberty + Odin (no War Machine)",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "liberty",
-              "odin"
-            ],
-            "score": 5
-          }
-        ]
-      },
-      {
-        "group": "Odin + Gladiator + Thanos (Endgame) + Kahhori + Doctor Doom",
-        "variant": "Odin + Gladiator + Thanos (Endgame) + Kahhori + Doctor Doom",
-        "counters": [
-          {
-            "display": "Brimstone",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Liberty + Mephisto (no War Machine)",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "liberty",
-              "mephisto"
-            ],
-            "score": 40
-          }
-        ]
-      },
-      {
         "group": "Phoenix Force + Blastaar + Thunderstrike",
         "variant": "Phoenix Force + Blastaar + Thunderstrike",
         "counters": [
@@ -17525,212 +17499,18 @@
         ]
       },
       {
-        "group": "Professor Xavier + Black Knight + Phoenix Force + Knull",
-        "variant": "Professor Xavier + Black Knight + Phoenix Force + Knull",
-        "counters": [
-          {
-            "display": "Quasar + Ares + Storm + Shadow King + Emma Frost (X-Men)",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "ares",
-              "emma frost (x-men)",
-              "quasar",
-              "shadow king",
-              "storm"
-            ],
-            "score": 30
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Black Knight + Void Knight + Emma Frost (X-Men) + Knull",
-        "variant": "Professor Xavier + Black Knight + Void Knight + Emma Frost (X-Men) + Knull",
-        "counters": [
-          {
-            "display": "Professor Xavier + Jean Grey + Storm + Emma Frost + Doctor Doom",
-            "rating": "▼",
-            "notes": "",
-            "tokens": [
-              "doctor doom",
-              "emma frost",
-              "jean grey",
-              "professor xavier",
-              "storm"
-            ],
-            "score": 10
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Songbird + Sasquatch + Thanos (Endgame) + Knull",
-        "variant": "Professor Xavier + Songbird + Sasquatch + Thanos (Endgame) + Knull",
-        "counters": [
-          {
-            "display": "Quasar + Storm + Jean Grey + Apocalypse + Songbird (Quasar needs to have his Awakened Ultimate)",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "apocalypse",
-              "jean grey",
-              "quasar",
-              "songbird (quasar needs to have his awakened ultimate)",
-              "storm"
-            ],
-            "score": 5
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Odin + Knull + Emma Frost (X-Men) + Storm",
-        "variant": "Professor Xavier + Odin + Knull + Emma Frost (X-Men) + Storm",
-        "counters": [
-          {
-            "display": "Professor Xavier + Ares + Nightcrawler + Havok + Phoenix",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "ares",
-              "havok",
-              "nightcrawler",
-              "phoenix",
-              "professor xavier"
-            ],
-            "score": 30
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Odin + Knull + Black Knight + Songbird",
-        "variant": "Professor Xavier + Odin + Knull + Black Knight + Songbird",
-        "counters": [
-          {
-            "display": "Quasar + Mephisto + Phoenix Force + Havok",
-            "rating": "▼▼",
-            "notes": "",
-            "tokens": [
-              "havok",
-              "mephisto",
-              "phoenix force",
-              "quasar"
-            ],
-            "score": 5
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Odin + Knull + Emma Frost (X-Men) + Songbird",
-        "variant": "Professor Xavier + Odin + Knull + Emma Frost (X-Men) + Songbird",
-        "counters": [
-          {
-            "display": "Professor Xavier + Invisible Woman (MCU) + Human Torch + The Thing + Quasar",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "human torch",
-              "invisible woman (mcu)",
-              "professor xavier",
-              "quasar",
-              "the thing"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Professor Xavier + Quasar + Jean Grey + Storm + Songbird (Quasar needs to have his Awakened Ultimate)",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "jean grey",
-              "professor xavier",
-              "quasar",
-              "songbird (quasar needs to have his awakened ultimate)",
-              "storm"
-            ],
-            "score": 40
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Odin + Knull + Lilandra + Gladiator",
-        "variant": "Professor Xavier + Odin + Knull + Lilandra + Gladiator",
-        "counters": [
-          {
-            "display": "Professor Xavier + Quasar + Storm + Jean Grey + Havok",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "havok",
-              "jean grey",
-              "professor xavier",
-              "quasar",
-              "storm"
-            ],
-            "score": 30
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Nightcrawler + Gorr + Lilandra + Sasquatch",
-        "variant": "Professor Xavier + Nightcrawler + Gorr + Lilandra + Sasquatch",
-        "counters": [
-          {
-            "display": "Liberty + Mephisto (no War Machine)",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "liberty",
-              "mephisto"
-            ],
-            "score": 30
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Black Knight + Dormammu + Shadow King + Emma Frost (X-Men)",
-        "variant": "Professor Xavier + Black Knight + Dormammu + Shadow King + Emma Frost (X-Men)",
-        "counters": [
-          {
-            "display": "Fantastic Four (MCU) + Black Cat + Ares",
-            "rating": "▲▲",
-            "notes": "Black Cat should be a Skirmisher, while Franklin and Invisible Woman (MCU) should be Strikers. Use Black Cat’s Special ability and target Professor Xavier. Then, use the Special abilities of both Franklin and Invisible Woman (MCU), also targeting Professor Xavier. This should be enough to take him out. Once Professor Xavier is defeated, the rest of the fight becomes much easier.",
-            "tokens": [
-              "ares",
-              "black cat",
-              "fantastic four (mcu)"
-            ],
-            "score": 40
-          }
-        ]
-      },
-      {
-        "group": "Professor Xavier + Knull + Nightcrawler + Shadow King + Emma Frost (X-Men)",
-        "variant": "Professor Xavier + Knull + Nightcrawler + Shadow King + Emma Frost (X-Men)",
-        "counters": [
-          {
-            "display": "Brimstone – if you have diamonds on Daimon Hellstrom, and if there is at least one non-GT20 character, this is a really easy fight",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "brimstone – if you have diamonds on daimon hellstrom, and if there is at least one non-gt20 character, this is a really easy fight"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Fantastic Four (MCU) + Quasar",
-            "rating": "▼▼▼",
-            "notes": "",
-            "tokens": [
-              "fantastic four (mcu)",
-              "quasar"
-            ],
-            "score": 0
-          }
-        ]
-      },
-      {
         "group": "Retcon",
         "variant": "Retcon",
         "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
           {
             "display": "Menace",
             "rating": "▲▲▲",
@@ -17850,6 +17630,16 @@
         "variant": "Shadow Conclave",
         "counters": [
           {
+            "display": "Savage Land + Professor Xavier",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "professor xavier",
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Daimon Hellstrom + Living Mummy + Strange (Heartless) + Guardian + Iron Patriot If opposing Thanos is strong enough to reduce your Living Mummy’s health to 25% or lower with his Special, you will lose the battle. Your Daimon needs to be huge.",
             "rating": "▲▲▲",
             "notes": "",
@@ -17934,6 +17724,16 @@
         "variant": "Shadow Conclave + Mephisto",
         "counters": [
           {
+            "display": "Savage Land + Professor Xavier",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "professor xavier",
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
             "display": "Professor Xavier + Quasar + Kingpin + Storm + Havok Stun Executioner with Storm, Stun High Evolutionary with Havok",
             "rating": "▲▲▲",
             "notes": "",
@@ -17955,6 +17755,22 @@
               "guardian"
             ],
             "score": 40
+          }
+        ]
+      },
+      {
+        "group": "Shadow Conclave + Morph",
+        "variant": "Shadow Conclave + Morph",
+        "counters": [
+          {
+            "display": "Savage Land + Professor Xavier",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "professor xavier",
+              "savage land"
+            ],
+            "score": 50
           }
         ]
       },
@@ -18500,184 +18316,6 @@
         ]
       },
       {
-        "group": "Secret Defenders + Super Skrull (instead of Doctor Strange)",
-        "variant": "Secret Defenders + Super Skrull (instead of Doctor Strange)",
-        "counters": [
-          {
-            "display": "Liberty",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "liberty"
-            ],
-            "score": 30
-          },
-          {
-            "display": "Absolute A-Force",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "absolute a-force"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Mercs For Money",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "mercs for money"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Out Of Time",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "out of time"
-            ],
-            "score": 30
-          },
-          {
-            "display": "Knowhere + Super Skrull (instead of Star-Lord)",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "knowhere",
-              "super skrull"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Undying + Apocalypse",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "apocalypse",
-              "undying"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Black Knight, Captain Carter, Captain America, Doctor Doom +1",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "black knight, captain carter, captain america, doctor doom"
-            ],
-            "score": 30
-          },
-          {
-            "display": "Knowhere",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "knowhere"
-            ],
-            "score": 30
-          },
-          {
-            "display": "Gamma",
-            "rating": "▼",
-            "notes": "",
-            "tokens": [
-              "gamma"
-            ],
-            "score": 10
-          }
-        ]
-      },
-      {
-        "group": "Knowhere + Super Skrull (instead of Star-Lord)",
-        "variant": "Knowhere + Super Skrull (instead of Star-Lord)",
-        "counters": [
-          {
-            "display": "Liberty",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "liberty"
-            ],
-            "score": 30
-          },
-          {
-            "display": "Absolute A-Force",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "absolute a-force"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Mercs For Money",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "mercs for money"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Gamma + Super Skrull (instead of Abomination)",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "gamma",
-              "super skrull"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Undying + Apocalypse",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "apocalypse",
-              "undying"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Mighty Avenger",
-            "rating": "▲▲▲",
-            "notes": "",
-            "tokens": [
-              "mighty avenger"
-            ],
-            "score": 50
-          },
-          {
-            "display": "Knowhere",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "knowhere"
-            ],
-            "score": 40
-          },
-          {
-            "display": "Out Of Time",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "out of time"
-            ],
-            "score": 30
-          },
-          {
-            "display": "Gamma",
-            "rating": "▲",
-            "notes": "",
-            "tokens": [
-              "gamma"
-            ],
-            "score": 30
-          }
-        ]
-      },
-      {
         "group": "Secret Defenders",
         "variant": "Secret Defenders",
         "counters": [
@@ -19027,6 +18665,15 @@
         "variant": "Symbiote Six",
         "counters": [
           {
+            "display": "Savage Land",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 40
+          },
+          {
             "display": "Brimstone + Odin (no Elsa Bloodstone)",
             "rating": "▲▲",
             "notes": "",
@@ -19097,6 +18744,16 @@
         "group": "Symbiote Six + Professor Xavier",
         "variant": "Symbiote Six + Professor Xavier",
         "counters": [
+          {
+            "display": "Savage Land + Professor Xavier",
+            "rating": "▲",
+            "notes": "",
+            "tokens": [
+              "professor xavier",
+              "savage land"
+            ],
+            "score": 30
+          },
           {
             "display": "Franklin Richards + Invisible Woman (MCU) + Human Torch + Professor Xavier + Silver Surfer (Breaker)",
             "rating": "▲▲",
@@ -19362,16 +19019,14 @@
         "variant": "Timeless Eternal",
         "counters": [
           {
-            "display": "Timeless Eternals + Oath/Cable/Kang (no Sersi) (focus on Gligamesh)",
-            "rating": "▲",
+            "display": "Savage Land + Sabretooth (Breaker) (Skirmisher)",
+            "rating": "▲▲",
             "notes": "",
             "tokens": [
-              "cable",
-              "kang (focus on gligamesh)",
-              "oath",
-              "timeless eternals"
+              "sabretooth (breaker)",
+              "savage land"
             ],
-            "score": 30
+            "score": 40
           }
         ]
       },
@@ -19826,6 +19481,15 @@
             "score": 40
           },
           {
+            "display": "Savage Land",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 40
+          },
+          {
             "display": "Omen + Spider-Man (no Ronan the Accuser)",
             "rating": "▲▲",
             "notes": "",
@@ -19881,6 +19545,15 @@
               "nightstalker",
               "professor xavier",
               "quasar"
+            ],
+            "score": 40
+          },
+          {
+            "display": "Savage Land",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
             ],
             "score": 40
           },
