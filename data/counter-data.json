@@ -2,7 +2,7 @@
   "Cosmic Crucible": {
     "mode": "Cosmic Crucible",
     "season": "Season 26",
-    "source": "Marvel Church scheduled refresh (2026-12-04T19:03:51Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-05T18:47:08Z)",
     "defenses": [
       {
         "group": "A.I. Avenger",
@@ -9024,7 +9024,7 @@
   "Alliance War": {
     "mode": "Alliance War",
     "season": "Current War Season",
-    "source": "Marvel Church scheduled refresh (2026-12-04T19:03:51Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-05T18:47:08Z)",
     "defenses": [
       {
         "group": "A. I. Avenger",
@@ -13328,6 +13328,15 @@
             "score": 40
           },
           {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 40
+          },
+          {
             "display": "Winter Guard",
             "rating": "▲▲",
             "notes": "",
@@ -13373,6 +13382,15 @@
               "savage land"
             ],
             "score": 50
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 40
           },
           {
             "display": "Omen",
@@ -13454,6 +13472,15 @@
             "score": 50
           },
           {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 40
+          },
+          {
             "display": "Quasar + Black Panther (Shuri) + Ares + Storm + Songbird",
             "rating": "▲▲",
             "notes": "Use Black Panther (Shuri)’s Special on Franklin. Use Songbird’s Ultimate. With Storm, use her Special on Invisible Woman (MCU). For Quasar, use the Special on Professor Xavier if he has more than 40% HP—if he has less, use the Ultimate instead. With Ares, use Ultimate on Mr. Fantastic (MCU).",
@@ -13525,6 +13552,15 @@
               "yo-yo"
             ],
             "score": 40
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 0
           }
         ]
       },
@@ -13542,6 +13578,16 @@
             "score": 50
           },
           {
+            "display": "Fantastic Four (MCU) + Quasar (no The Thing)",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "fantastic four (mcu)",
+              "quasar"
+            ],
+            "score": 40
+          },
+          {
             "display": "Quasar + Ares + Black Cat + Songbird + Havok or Mephisto if punch up is huge",
             "rating": "▲▲",
             "notes": "Use Songbird’s Ultimate, use Black Cat’s Special to stun Franklin. With Quasar, use the Ultimate ability and aim at Professor Xavier. Once Xavier and Franklin are eliminated, shift your focus to Odin.",
@@ -13555,6 +13601,16 @@
             "score": 40
           },
           {
+            "display": "Timeless Eternal + Quasar",
+            "rating": "▲",
+            "notes": "",
+            "tokens": [
+              "quasar",
+              "timeless eternal"
+            ],
+            "score": 30
+          },
+          {
             "display": "Fantastic Four (MCU) + Professor Xavier + Black Cat",
             "rating": "▲",
             "notes": "To ensure success in this scenario, assign Skirmisher to Franklin and Striker to Invisible Woman (MCU). Your IW should ideally have 1-3 diamonds for optimal results. A 6 or 7 Red Star Invisible Woman (MCU) is capable of handling the situation if the opposing Professor is at 5 Red Stars or less.",
@@ -13564,16 +13620,6 @@
               "professor xavier"
             ],
             "score": 30
-          },
-          {
-            "display": "Fantastic Four (MCU) + Quasar (no The Thing)",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "fantastic four (mcu)",
-              "quasar"
-            ],
-            "score": 40
           }
         ]
       },
@@ -13600,6 +13646,16 @@
               "professor xavier"
             ],
             "score": 50
+          },
+          {
+            "display": "Timeless Eternal + Quasar",
+            "rating": "▲",
+            "notes": "",
+            "tokens": [
+              "quasar",
+              "timeless eternal"
+            ],
+            "score": 30
           },
           {
             "display": "Liberty + Quasar",
@@ -13635,6 +13691,15 @@
               "brimstone"
             ],
             "score": 40
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 30
           }
         ]
       },
@@ -13677,6 +13742,15 @@
             "notes": "",
             "tokens": [
               "undying"
+            ],
+            "score": 40
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
             ],
             "score": 40
           },
@@ -13725,6 +13799,15 @@
               "undying"
             ],
             "score": 50
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 40
           }
         ]
       },
@@ -15225,6 +15308,15 @@
             "score": 50
           },
           {
+            "display": "Timeless Eternal",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -15819,6 +15911,15 @@
             "score": 50
           },
           {
+            "display": "Timeless Eternal",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 50
+          },
+          {
             "display": "Brimstone",
             "rating": "▲▲▲",
             "notes": "",
@@ -15931,6 +16032,15 @@
             "notes": "",
             "tokens": [
               "savage land"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
             ],
             "score": 50
           },
@@ -17542,6 +17652,15 @@
             "score": 40
           },
           {
+            "display": "Timeless Eternal (if you took down Barracks)",
+            "rating": "▼",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 10
+          },
+          {
             "display": "Winter Guard + Emma Frost / Knull / Captain America",
             "rating": "▼▼",
             "notes": "",
@@ -17559,6 +17678,57 @@
             "notes": "",
             "tokens": [
               "winter guard"
+            ],
+            "score": 0
+          }
+        ]
+      },
+      {
+        "group": "Savage Land",
+        "variant": "Savage Land",
+        "counters": [
+          {
+            "display": "Annihilus + 4",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "annihilus"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Menace (if Barracks are up)",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Menace (if you took down Barracks)",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 0
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 0
+          },
+          {
+            "display": "Symbiote Six",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "symbiote six"
             ],
             "score": 0
           }
@@ -17666,6 +17836,15 @@
             "score": 50
           },
           {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 40
+          },
+          {
             "display": "Fantastic Four (MCU) + Professor Xavier + Odin (no The Thing and Human Torch) focus on High Evolutionary",
             "rating": "▲▲",
             "notes": "",
@@ -17747,6 +17926,15 @@
             "score": 50
           },
           {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 40
+          },
+          {
             "display": "Brimstone + Guardian (no Elsa Bloodstone)",
             "rating": "▲▲",
             "notes": "",
@@ -17771,6 +17959,15 @@
               "savage land"
             ],
             "score": 50
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 40
           }
         ]
       },
@@ -18737,6 +18934,15 @@
               "storm (mighty)"
             ],
             "score": 40
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 5
           }
         ]
       },
@@ -18766,6 +18972,15 @@
               "silver surfer (breaker)"
             ],
             "score": 40
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 0
           }
         ]
       },
@@ -19424,6 +19639,15 @@
         "variant": "Winter Guard",
         "counters": [
           {
+            "display": "Timeless Eternal",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 50
+          },
+          {
             "display": "Professor Xavier + Quasar + Blade + Oath + Agatha Harkness",
             "rating": "▲",
             "notes": "",
@@ -19514,6 +19738,15 @@
         "group": "Winter Guard + Emma Frost",
         "variant": "Winter Guard + Emma Frost",
         "counters": [
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 50
+          },
           {
             "display": "Fantastic Four (MCU) + Professor Xavier + Apocalypse / Nightcrawler",
             "rating": "▲",
