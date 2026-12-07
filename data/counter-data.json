@@ -2,7 +2,7 @@
   "Cosmic Crucible": {
     "mode": "Cosmic Crucible",
     "season": "Season 26",
-    "source": "Marvel Church scheduled refresh (2026-12-06T18:43:54Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-07T23:49:39Z)",
     "defenses": [
       {
         "group": "A.I. Avenger",
@@ -9024,7 +9024,7 @@
   "Alliance War": {
     "mode": "Alliance War",
     "season": "Current War Season",
-    "source": "Marvel Church scheduled refresh (2026-12-06T18:43:54Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-07T23:49:39Z)",
     "defenses": [
       {
         "group": "A. I. Avenger",
@@ -9200,6 +9200,15 @@
         "variant": "Absolute A-Force",
         "counters": [
           {
+            "display": "Menace",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 50
+          },
+          {
             "display": "Omen",
             "rating": "▲▲▲",
             "notes": "",
@@ -9288,6 +9297,15 @@
             "score": 5
           },
           {
+            "display": "West Coast Avenger",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 0
+          },
+          {
             "display": "Astral",
             "rating": "▼▼▼",
             "notes": "In case the opponent has a slightly weaker AAF team, Astral can successfully deal with them. Especially if the Overpower rating on your characters is higher than the opponent’s. Astral has strong mitigation and sustain, and they will withstand the opponent’s starting onslaught without problems. When it’s their turn to play, they will destroy AAF. No special tactics are necessary, but it needs to be a solid punch down – around 2 million.",
@@ -9321,6 +9339,15 @@
               "brimstone"
             ],
             "score": 40
+          },
+          {
+            "display": "Menace",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 0
           }
         ]
       },
@@ -9405,6 +9432,24 @@
               "super skrull"
             ],
             "score": 30
+          },
+          {
+            "display": "Menace",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 0
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 0
           }
         ]
       },
@@ -9497,6 +9542,15 @@
         "variant": "Absolute A-Force + Odin",
         "counters": [
           {
+            "display": "Menace",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 50
+          },
+          {
             "display": "Omen",
             "rating": "▲▲▲",
             "notes": "",
@@ -9534,6 +9588,15 @@
               "mephisto"
             ],
             "score": 40
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 5
           }
         ]
       },
@@ -9596,6 +9659,15 @@
               "secret warrior"
             ],
             "score": 30
+          },
+          {
+            "display": "Menace",
+            "rating": "▼▼",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 5
           }
         ]
       },
@@ -9685,6 +9757,24 @@
               "scientist supreme"
             ],
             "score": 30
+          },
+          {
+            "display": "Menace",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 0
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 0
           }
         ]
       },
@@ -9726,6 +9816,15 @@
             "tokens": [
               "orchis",
               "quasar"
+            ],
+            "score": 30
+          },
+          {
+            "display": "Menace",
+            "rating": "▲",
+            "notes": "",
+            "tokens": [
+              "menace"
             ],
             "score": 30
           }
@@ -9772,6 +9871,15 @@
               "ultimus"
             ],
             "score": 40
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 0
           }
         ]
       },
@@ -10197,6 +10305,15 @@
             "score": 50
           },
           {
+            "display": "West Coast Avenger",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 50
+          },
+          {
             "display": "Shadow Conclave",
             "rating": "▲▲▲",
             "notes": "",
@@ -10276,6 +10393,15 @@
               "vigilante"
             ],
             "score": 40
+          },
+          {
+            "display": "Menace",
+            "rating": "▼▼▼",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 0
           }
         ]
       },
@@ -10336,6 +10462,15 @@
               "undying"
             ],
             "score": 50
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 40
           },
           {
             "display": "Liberty",
@@ -11739,6 +11874,15 @@
               "green goblin (classic)",
               "insidious six",
               "vulture"
+            ],
+            "score": 40
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▲▲",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
             ],
             "score": 40
           },
