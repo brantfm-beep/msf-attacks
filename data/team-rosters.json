@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "Marvel Church Team Breakdowns",
-    "generated_at": "2026-12-10T00:54:26Z",
+    "generated_at": "2026-12-11T03:28:01Z",
     "failures": [
       "Annihilator: Only found 0 team members; need at least 3 to use as a partial roster."
     ]
@@ -41,6 +41,13 @@
       "Hellverine",
       "Satana",
       "The Hood"
+    ],
+    "Acolyte of Doom": [
+      "M.O.D.O.K.",
+      "Doctor Doom",
+      "Bastion",
+      "Kang the Conqueror",
+      "Mole Man"
     ],
     "Alpha Flight": [
       "Sasquatch",

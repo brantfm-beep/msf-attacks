@@ -24,6 +24,7 @@
     "arter",
     "Azazel",
     "Baron Zemo",
+    "Bastion",
     "Beast",
     "Beta Ray Bill",
     "Bishop",
@@ -199,6 +200,7 @@
     "Loki (Teen)",
     "Longshot",
     "Luke Cage",
+    "M.O.D.O.K.",
     "Madelyne Pryor",
     "Maestro",
     "Magik",
@@ -223,6 +225,7 @@
     "Mister Sinister",
     "Misty Knight",
     "Mockingbird",
+    "Mole Man",
     "Moon Girl",
     "Moon Knight",
     "Moondragon",
@@ -415,5 +418,5 @@
     "Yondu"
   ],
   "source": "Marvel Church character directory + Team Breakdown rosters",
-  "generated_at": "2026-12-10T00:54:26Z"
+  "generated_at": "2026-12-11T03:28:01Z"
 }
