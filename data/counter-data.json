@@ -2,7 +2,7 @@
   "Cosmic Crucible": {
     "mode": "Cosmic Crucible",
     "season": "Season 26",
-    "source": "Marvel Church scheduled refresh (2026-12-16T19:55:45Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-17T16:35:32Z)",
     "defenses": [
       {
         "group": "A.I. Avenger",
@@ -546,6 +546,88 @@
               "shadow king"
             ],
             "score": 0
+          }
+        ]
+      },
+      {
+        "group": "Acolyte of Doom",
+        "variant": "Acolyte of Doom",
+        "counters": [
+          {
+            "display": "Dread",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "dread"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Exalted X-Men",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "exalted x-men"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Daring Warrior",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "daring warrior"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Phoenix Force + 2",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "phoenix force"
+            ],
+            "score": 50
+          },
+          {
+            "display": "New Mutant",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "new mutant"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Accursed",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "accursed"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Starjammer",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "starjammer"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Blastaar + Thunderstrike + Kahhori + Guardian + Scientist Supreme (Blastaar needs to have Awakened Basic and Passive, Thunderstrike needs to have Awakened Passive)",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "blastaar",
+              "guardian",
+              "kahhori",
+              "scientist supreme (blastaar needs to have awakened basic and passive, thunderstrike needs to have awakened passive)",
+              "thunderstrike"
+            ],
+            "score": 50
           }
         ]
       },
@@ -9024,7 +9106,7 @@
   "Alliance War": {
     "mode": "Alliance War",
     "season": "Current War Season",
-    "source": "Marvel Church scheduled refresh (2026-12-16T19:55:45Z)",
+    "source": "Marvel Church scheduled refresh (2026-12-17T16:35:32Z)",
     "defenses": [
       {
         "group": "A. I. Avenger",
@@ -10288,6 +10370,142 @@
               "mighty avenger"
             ],
             "score": 0
+          }
+        ]
+      },
+      {
+        "group": "Acolyte of Doom",
+        "variant": "Acolyte of Doom",
+        "counters": [
+          {
+            "display": "Savage Land",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "savage land"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Menace",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "menace"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Nightreaver + Blade + Old Man Logan",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "blade",
+              "nightreaver",
+              "old man logan"
+            ],
+            "score": 50
+          },
+          {
+            "display": "West Coast Avenger",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "west coast avenger"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Timeless Eternal",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "timeless eternal"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Omen",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "omen"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Shadow Conclave",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "shadow conclave"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Winter Guard",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "winter guard"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Undying",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "undying"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Brimstone",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "brimstone"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Secret Warrior",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "secret warrior"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Fantastic Four (MCU) + Sentry (no Mr. Fantastic) Stun Doom with The Thing’s Ultimate",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "fantastic four (mcu)",
+              "sentry stun doom with the thing’s ultimate"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Insidious Six",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "insidious six"
+            ],
+            "score": 50
+          },
+          {
+            "display": "Mercs for Money + Taskmaster",
+            "rating": "▲▲▲",
+            "notes": "",
+            "tokens": [
+              "mercs for money",
+              "taskmaster"
+            ],
+            "score": 50
           }
         ]
       },
