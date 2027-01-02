@@ -2,7 +2,7 @@
   "Cosmic Crucible": {
     "mode": "Cosmic Crucible",
     "season": "Season 26",
-    "source": "Marvel Church scheduled refresh (2027-01-01T18:13:36Z)",
+    "source": "Marvel Church scheduled refresh (2027-01-02T16:54:58Z)",
     "defenses": [
       {
         "group": "A.I. Avenger",
@@ -9106,7 +9106,7 @@
   "Alliance War": {
     "mode": "Alliance War",
     "season": "Current War Season",
-    "source": "Marvel Church scheduled refresh (2027-01-01T18:13:36Z)",
+    "source": "Marvel Church scheduled refresh (2027-01-02T16:54:58Z)",
     "defenses": [
       {
         "group": "A. I. Avenger",
@@ -12837,15 +12837,6 @@
               "west coast avenger"
             ],
             "score": 50
-          },
-          {
-            "display": "Shadow Conclave",
-            "rating": "▲▲",
-            "notes": "",
-            "tokens": [
-              "shadow conclave"
-            ],
-            "score": 40
           },
           {
             "display": "Winter Guard",
